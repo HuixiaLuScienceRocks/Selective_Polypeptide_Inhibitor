@@ -4,7 +4,7 @@ by Jordi Marti, Jordi Faraudo, and Huixia Lu*
 
 Corresponding: *huixia.lu@upc.edu*
 
-The current study describes the polypeptide that recognizes the conformational diversity induced by the G12D mutation in KRas and preferentially targets KRas-G12D over its wild-type counterpart, building on the observations reported in the present paper, is now available on bioRxiv: *https://lnkd.in/eB_H2bCy*
+The current study describes the polypeptide that recognizes the conformational diversity induced by the G12D mutation in KRas and preferentially targets KRas-G12D over its wild-type counterpart, building on the observations reported in the present paper, is now available on bioRxiv: *[https://lnkd.in/eB_H2bCy](https://www.biorxiv.org/content/10.64898/2026.11.26.769561v1)*
 
 #### Simulating packages used in this work for conducting MD simulations:
 
