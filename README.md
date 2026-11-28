@@ -1,6 +1,10 @@
 ## In this repository, we provide essential files for a manuscript: "Structure-Guided Design of a c-Src-Inspired Polypeptide Inhibitor Targeting KRas4B-G12D."
 
-by Huixia Lu*, Jordi Faraudo, and Jordi Marti
+by Jordi Marti, Jordi Faraudo, and Huixia Lu*
+
+Corresponding: *huixia.lu@upc.edu*
+
+The current study describes the polypeptide that recognizes the conformational diversity induced by the G12D mutation in KRas and preferentially targets KRas-G12D over its wild-type counterpart, building on the observations reported in the present paper, is now available on bioRxiv: *https://lnkd.in/eB_H2bCy*
 
 #### Simulating packages used in this work for conducting MD simulations:
 
