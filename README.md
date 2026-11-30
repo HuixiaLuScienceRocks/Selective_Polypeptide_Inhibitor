@@ -1,6 +1,6 @@
 ## In this repository, we provide essential files for a manuscript: "Structure-Guided Design of a c-Src-Inspired Polypeptide Inhibitor Targeting KRas4B-G12D."
 
-by Jordi Marti, Jordi Faraudo, and Huixia Lu*
+by Huixia Lu*, Jordi Faraudo, and Jordi Marti
 
 Corresponding: *huixia.lu@upc.edu*
 
